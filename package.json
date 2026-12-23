@@ -1,0 +1,11 @@
+{
+  "name": "casto-score-bench",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bench": "node robot.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}

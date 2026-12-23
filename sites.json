@@ -1,0 +1,22 @@
+[
+  {
+    "nom": "IKEA",
+    "url": "https://www.ikea.com/fr/fr/"
+  },
+  {
+    "nom": "ManoMano",
+    "url": "https://www.manomano.fr/"
+  },
+  {
+    "nom": "La Redoute",
+    "url": "https://www.laredoute.fr/"
+  },
+  {
+    "nom": "Brico Dépôt",
+    "url": "https://www.bricodepot.fr/"
+  },
+  {
+    "nom": "Leroy Merlin",
+    "url": "https://www.leroymerlin.fr/"
+  }
+]

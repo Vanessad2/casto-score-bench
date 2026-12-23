@@ -1,0 +1,62 @@
+{
+  "format": "casto-score-marche",
+  "date": "2026-12-23",
+  "concurrents": [
+    {
+      "nom": "IKEA",
+      "date": "2026-12-23",
+      "promo": 24,
+      "image": false,
+      "prix": 28,
+      "ecrans": 14.9,
+      "tailles": 5,
+      "reference": true,
+      "gain": true,
+      "objet": true,
+      "dates": true,
+      "exemple": "-15% sur tous les surmatelas"
+    },
+    {
+      "nom": "ManoMano",
+      "date": "2026-12-23",
+      "promo": null,
+      "image": false,
+      "prix": 20,
+      "ecrans": 7.2,
+      "tailles": 5,
+      "reference": true,
+      "gain": false,
+      "objet": false,
+      "dates": false,
+      "exemple": ""
+    },
+    {
+      "nom": "La Redoute",
+      "date": "2026-12-23",
+      "promo": 23,
+      "image": false,
+      "prix": 16,
+      "ecrans": 6.4,
+      "tailles": 5,
+      "reference": true,
+      "gain": false,
+      "objet": true,
+      "dates": true,
+      "exemple": "Le mois du blanc : -40%* dès 2"
+    },
+    {
+      "nom": "Brico Dépôt",
+      "date": "2026-12-23",
+      "promo": null,
+      "image": true,
+      "prix": 40,
+      "ecrans": 9.2,
+      "tailles": 7,
+      "reference": false,
+      "gain": false,
+      "objet": true,
+      "dates": true,
+      "exemple": "offre spéciale exclu dépôt -10% dès 100€ d’achat"
+    }
+  ]
+}
