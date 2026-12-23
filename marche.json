@@ -1,62 +1,165 @@
 {
-  "format": "casto-score-marche",
-  "date": "2026-12-23",
-  "concurrents": [
-    {
-      "nom": "IKEA",
-      "date": "2026-12-23",
-      "promo": 24,
-      "image": false,
-      "prix": 28,
-      "ecrans": 14.9,
-      "tailles": 5,
-      "reference": true,
-      "gain": true,
-      "objet": true,
-      "dates": true,
-      "exemple": "-15% sur tous les surmatelas"
-    },
-    {
-      "nom": "ManoMano",
-      "date": "2026-12-23",
-      "promo": null,
-      "image": false,
-      "prix": 20,
-      "ecrans": 7.2,
-      "tailles": 5,
-      "reference": true,
-      "gain": false,
-      "objet": false,
-      "dates": false,
-      "exemple": ""
-    },
-    {
-      "nom": "La Redoute",
-      "date": "2026-12-23",
-      "promo": 23,
-      "image": false,
-      "prix": 16,
-      "ecrans": 6.4,
-      "tailles": 5,
-      "reference": true,
-      "gain": false,
-      "objet": true,
-      "dates": true,
-      "exemple": "Le mois du blanc : -40%* dès 2"
-    },
-    {
-      "nom": "Brico Dépôt",
-      "date": "2026-12-23",
-      "promo": null,
-      "image": true,
-      "prix": 40,
-      "ecrans": 9.6,
-      "tailles": 7,
-      "reference": false,
-      "gain": false,
-      "objet": true,
-      "dates": true,
-      "exemple": "offre spéciale exclu dépôt -10% dès 100€ d'achat"
-    }
-  ]
+ "format": "casto-score-marche",
+ "date": "2026-12-23",
+ "periode": {
+  "debut": "2026-12-23",
+  "fin": "2026-12-23",
+  "jours": 1,
+  "fenetre": 30
+ },
+ "passage": {
+  "IKEA": "mesuré",
+  "ManoMano": "indisponible : page refusée, code 403",
+  "La Redoute": "indisponible : page refusée, code 403",
+  "Brico Dépôt": "mesuré",
+  "Leroy Merlin": "indisponible : page refusée, code 403"
+ },
+ "concurrents": [
+  {
+   "nom": "IKEA",
+   "date": "2026-12-23",
+   "jours": 1,
+   "promo": 24,
+   "joursPromo": 1,
+   "image": false,
+   "prix": 28,
+   "ecrans": 14.9,
+   "tailles": 5,
+   "reference": true,
+   "gain": true,
+   "objet": true,
+   "dates": true,
+   "freq": {
+    "reference": 1,
+    "gain": 1,
+    "objet": 1,
+    "dates": 1
+   },
+   "exemple": "-15% sur tous les surmatelas"
+  },
+  {
+   "nom": "ManoMano",
+   "date": "2026-12-23",
+   "jours": 1,
+   "promo": null,
+   "joursPromo": 0,
+   "image": false,
+   "prix": 20,
+   "ecrans": 7.2,
+   "tailles": 5,
+   "reference": true,
+   "gain": false,
+   "objet": false,
+   "dates": false,
+   "freq": {
+    "reference": 1,
+    "gain": 0,
+    "objet": 0,
+    "dates": 0
+   },
+   "exemple": ""
+  },
+  {
+   "nom": "La Redoute",
+   "date": "2026-12-23",
+   "jours": 1,
+   "promo": 23,
+   "joursPromo": 1,
+   "image": false,
+   "prix": 16,
+   "ecrans": 6.4,
+   "tailles": 5,
+   "reference": true,
+   "gain": false,
+   "objet": true,
+   "dates": true,
+   "freq": {
+    "reference": 1,
+    "gain": 0,
+    "objet": 1,
+    "dates": 1
+   },
+   "exemple": "Le mois du blanc : -40%* dès 2"
+  },
+  {
+   "nom": "Brico Dépôt",
+   "date": "2026-12-23",
+   "jours": 1,
+   "promo": null,
+   "joursPromo": 0,
+   "image": true,
+   "prix": 40,
+   "ecrans": 9.6,
+   "tailles": 7,
+   "reference": false,
+   "gain": false,
+   "objet": true,
+   "dates": true,
+   "freq": {
+    "reference": 0,
+    "gain": 0,
+    "objet": 1,
+    "dates": 1
+   },
+   "exemple": "offre spéciale exclu dépôt -10% dès 100€ d'achat"
+  }
+ ],
+ "historique": [
+  {
+   "nom": "ManoMano",
+   "date": "2026-12-23",
+   "promo": null,
+   "image": false,
+   "prix": 20,
+   "ecrans": 7.2,
+   "tailles": 5,
+   "reference": true,
+   "gain": false,
+   "objet": false,
+   "dates": false,
+   "exemple": ""
+  },
+  {
+   "nom": "La Redoute",
+   "date": "2026-12-23",
+   "promo": 23,
+   "image": false,
+   "prix": 16,
+   "ecrans": 6.4,
+   "tailles": 5,
+   "reference": true,
+   "gain": false,
+   "objet": true,
+   "dates": true,
+   "exemple": "Le mois du blanc : -40%* dès 2"
+  },
+  {
+   "nom": "IKEA",
+   "date": "2026-12-23",
+   "promo": 24,
+   "image": false,
+   "prix": 28,
+   "ecrans": 14.9,
+   "tailles": 5,
+   "reference": true,
+   "gain": true,
+   "objet": true,
+   "dates": true,
+   "exemple": "-15% sur tous les surmatelas"
+  },
+  {
+   "nom": "Brico Dépôt",
+   "date": "2026-12-23",
+   "promo": null,
+   "image": true,
+   "prix": 40,
+   "ecrans": 9.6,
+   "tailles": 7,
+   "reference": false,
+   "gain": false,
+   "objet": true,
+   "dates": true,
+   "exemple": "offre spéciale exclu dépôt -10% dès 100€ d'achat"
+  }
+ ]
 }
