@@ -50,13 +50,13 @@
       "promo": null,
       "image": true,
       "prix": 40,
-      "ecrans": 9.2,
+      "ecrans": 9.6,
       "tailles": 7,
       "reference": false,
       "gain": false,
       "objet": true,
       "dates": true,
-      "exemple": "offre spéciale exclu dépôt -10% dès 100€ d’achat"
+      "exemple": "offre spéciale exclu dépôt -10% dès 100€ d'achat"
     }
   ]
 }
