@@ -1,0 +1,25 @@
+name: Bench du jour
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mesurer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npx playwright install --with-deps chromium
+      - run: npm run bench
+      - run: |
+          git config user.name "bench"
+          git config user.email "bench@users.noreply.github.com"
+          git add marche.json
+          git diff --cached --quiet || git commit -m "Bench du jour"
+          git push
