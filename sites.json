@@ -18,5 +18,21 @@
   {
     "nom": "Leroy Merlin",
     "url": "https://www.leroymerlin.fr/"
+  },
+  {
+    "nom": "Mr.Bricolage",
+    "url": "https://www.mr-bricolage.fr/"
+  },
+  {
+    "nom": "Bricomarché",
+    "url": "https://www.bricomarche.com/"
+  },
+  {
+    "nom": "Conforama",
+    "url": "https://www.conforama.fr/"
+  },
+  {
+    "nom": "Maisons du Monde",
+    "url": "https://www.maisonsdumonde.com/FR/fr"
   }
 ]
