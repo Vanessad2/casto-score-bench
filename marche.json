@@ -1,10 +1,10 @@
 {
  "format": "casto-score-marche",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "periode": {
   "debut": "2026-12-23",
-  "fin": "2026-12-27",
-  "jours": 5,
+  "fin": "2026-12-28",
+  "jours": 6,
   "fenetre": 30
  },
  "passage": {
@@ -21,10 +21,10 @@
  "concurrents": [
   {
    "nom": "IKEA",
-   "date": "2026-12-27",
-   "jours": 5,
+   "date": "2026-12-28",
+   "jours": 6,
    "promo": 24,
-   "joursPromo": 5,
+   "joursPromo": 6,
    "image": false,
    "prix": 28,
    "ecrans": 14.9,
@@ -35,7 +35,7 @@
    "dates": true,
    "freq": {
     "reference": 1,
-    "gain": 0.8,
+    "gain": 0.83,
     "objet": 1,
     "dates": 1
    },
@@ -87,8 +87,8 @@
   },
   {
    "nom": "Brico Dépôt",
-   "date": "2026-12-27",
-   "jours": 5,
+   "date": "2026-12-28",
+   "jours": 6,
    "promo": null,
    "joursPromo": 0,
    "image": true,
@@ -102,7 +102,7 @@
    "freq": {
     "reference": 0,
     "gain": 0,
-    "objet": 0.2,
+    "objet": 0.17,
     "dates": 1
    },
    "exemple": "offre spéciale exclu dépôt -10% dès 100€ d'achat"
@@ -266,6 +266,34 @@
   {
    "nom": "Brico Dépôt",
    "date": "2026-12-27",
+   "promo": null,
+   "image": false,
+   "prix": 40,
+   "ecrans": 9.2,
+   "tailles": 7,
+   "reference": false,
+   "gain": false,
+   "objet": false,
+   "dates": true,
+   "exemple": ""
+  },
+  {
+   "nom": "IKEA",
+   "date": "2026-12-28",
+   "promo": 24,
+   "image": false,
+   "prix": 28,
+   "ecrans": 14.9,
+   "tailles": 5,
+   "reference": true,
+   "gain": true,
+   "objet": true,
+   "dates": true,
+   "exemple": "-15% sur tous les surmatelas"
+  },
+  {
+   "nom": "Brico Dépôt",
+   "date": "2026-12-28",
    "promo": null,
    "image": false,
    "prix": 40,
