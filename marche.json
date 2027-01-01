@@ -1,10 +1,10 @@
 {
  "format": "casto-score-marche",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "periode": {
   "debut": "2026-12-23",
-  "fin": "2026-12-31",
-  "jours": 9,
+  "fin": "2027-01-01",
+  "jours": 10,
   "fenetre": 30
  },
  "passage": {
@@ -21,13 +21,13 @@
  "concurrents": [
   {
    "nom": "IKEA",
-   "date": "2026-12-31",
-   "jours": 9,
-   "promo": 24,
-   "joursPromo": 9,
+   "date": "2027-01-01",
+   "jours": 10,
+   "promo": 28,
+   "joursPromo": 10,
    "image": false,
    "prix": 28,
-   "ecrans": 14.9,
+   "ecrans": 14.8,
    "tailles": 5,
    "reference": true,
    "gain": true,
@@ -35,11 +35,11 @@
    "dates": true,
    "freq": {
     "reference": 1,
-    "gain": 0.67,
+    "gain": 0.6,
     "objet": 1,
     "dates": 1
    },
-   "exemple": "-15% sur tous les surmatelas"
+   "exemple": "10% de remise immédiate sur IKEA.fr et l'App"
   },
   {
    "nom": "ManoMano",
@@ -87,8 +87,8 @@
   },
   {
    "nom": "Brico Dépôt",
-   "date": "2026-12-31",
-   "jours": 9,
+   "date": "2027-01-01",
+   "jours": 10,
    "promo": null,
    "joursPromo": 0,
    "image": true,
@@ -102,7 +102,7 @@
    "freq": {
     "reference": 0,
     "gain": 0,
-    "objet": 0.11,
+    "objet": 0.1,
     "dates": 1
    },
    "exemple": "offre spéciale exclu dépôt -10% dès 100€ d'achat"
@@ -382,6 +382,34 @@
    "image": false,
    "prix": 40,
    "ecrans": 8.5,
+   "tailles": 7,
+   "reference": false,
+   "gain": false,
+   "objet": false,
+   "dates": true,
+   "exemple": ""
+  },
+  {
+   "nom": "IKEA",
+   "date": "2027-01-01",
+   "promo": 64,
+   "image": false,
+   "prix": 28,
+   "ecrans": 13.8,
+   "tailles": 5,
+   "reference": true,
+   "gain": false,
+   "objet": true,
+   "dates": true,
+   "exemple": "10% de remise immédiate sur IKEA.fr et l'App"
+  },
+  {
+   "nom": "Brico Dépôt",
+   "date": "2027-01-01",
+   "promo": null,
+   "image": false,
+   "prix": 40,
+   "ecrans": 8.7,
    "tailles": 7,
    "reference": false,
    "gain": false,
